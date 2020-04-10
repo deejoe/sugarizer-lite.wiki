@@ -6,3 +6,5 @@
 | Choice 4 | Fractionater   | js                  | x                               |                             |
 | Alt 1    | Math Hurdler   | js                  |                                 | x                           |
 | Alt 2    | Math Island    | js                  |                                 | x                           |
+
+Hope this selection is okay!
