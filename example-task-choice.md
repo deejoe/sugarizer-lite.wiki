@@ -1,0 +1,8 @@
+| @ymoullec    | Project name                 | Language (py or js) | analyze? (X for yes) \<\-- either | or --> develop? (X for yes) |                                                
+|--------------|------------------------------|---------------------|-----------------------------------|-----------------------------|                                                
+| **Choice 1** | MazeWeb                      | Python              |                 X                 |                             |                                                
+| **Choice 2** |                              |                     |                                   |                             |                                                
+| **Choice 3** |                              |                     |                                   |                             |                                                
+| **Choice 4** |                              |                     |                                   |                             |                                                
+| **Alt 1**    |                              |                     |                                   |                             |                                                
+| **Alt 2**    |                              |                     |                                   |                             |  
