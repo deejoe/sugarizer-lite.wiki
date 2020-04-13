@@ -1,5 +1,6 @@
 ## To describe or reimplement (Python):
 
+|----------|----------------|---|---|---|
 | Alt 1    | Fractionauts   |   |   | X |
 | Alt 1    | Fractionauts   |   |   | X |
 | Choice 1 | Fractionauts   |   |   | X |
@@ -14,6 +15,7 @@
 
 ## To describe or reimplement (Python), alternate set:
 
+|----------|----------------|---|---|---|
 | Choice 4 | Anglegators    |   |   | X |
 | Alt 2    | Anglegators    |   | X |   |
 | Choice 4 | math-hurdler   |   |   | X |
@@ -22,6 +24,7 @@
 
 ## To describe (JavaScript):
 
+|----------|----------------|---|---|---|
 | Choice 4 | Fractionators  |   | x |   |
 | Choice 4 | Fractionators  |   |   | X |
 | Choice 2 | LabyrinthJS    |   | X |   |
