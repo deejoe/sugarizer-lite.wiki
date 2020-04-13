@@ -1,4 +1,4 @@
-This is my selection. I have a strong preference for porting the python stuff into JS. 
+This is my selection. I would really want to work with the JS stuff, but I feel like porting some of them into JS as well will be lots of fun :D
 
 |              | Project name                 | Language (py or js) | analyze? (X for yes) \<\-- either | or --> develop? (X for yes) |
 |--------------|:-----------------:|:---------------------:|:---------------------:|:--------------------:|
