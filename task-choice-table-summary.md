@@ -13,7 +13,9 @@
 | Alt 2    | Lemonade-stand |   |   | X |
 | Choice 4 | Lemonade-stand |   | X |   |
 
+
 ## To describe or reimplement (Python), alternate set:
+
 
 |----------|----------------|---|---|---|
 | Choice 4 | Anglegators    |   |   | X |
@@ -22,7 +24,9 @@
 | Alt 1    | math-hurdler   |   | X |   |
 | Alt 1    | Math Hurdler   |   |   | x |
 
+
 ## To describe (JavaScript):
+
 
 |----------|----------------|---|---|---|
 | Choice 4 | Fractionators  |   | x |   |
