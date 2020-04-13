@@ -12,7 +12,7 @@
 | Anglegators  |             |            |            |           |          |          |
 | math-hurdler | DennisSSDev |            |            | zsd7200   |          |          |
 | Numbers      |             |            |            |           |          |          |
-| AngleGators  | zethra      |            |            |           |          |          |
+| AngleGators  | zethra      |            |            |           |          |~~deejoe~~|
 
 | JavaScript    | describe 1 | describe 2  | describe 3 | develop 1 | develop2 | develop3 |
 |---------------|------------|-------------|------------|-----------|----------|----------|
