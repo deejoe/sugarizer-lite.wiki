@@ -1,0 +1,8 @@
+| @eza5640     | Project name                 | Language (py or js) | analyze? (X for yes) \<\-- either | or --> develop? (X for yes) |                                                
+|--------------|------------------------------|---------------------|-----------------------------------|-----------------------------|                                                
+| **Choice 1** | LabyrinthJS                  | JS                  |                 X                 |                             |                                                
+| **Choice 2** | Lemonade-Stand               | Python              |                                   |              X               |                                                
+| **Choice 3** | Numbers                      | Python (alt)        |                                   |              X              |                                                
+| **Choice 4** | FoodChain                    | JS                  |                 X                 |                             |                                                
+| **Alt 1**    | Fractionauts                 | Python              |                 X                 |                             |                                                
+| **Alt 2**    | Fractionators                | JS                  |                 X                 |                             |  
