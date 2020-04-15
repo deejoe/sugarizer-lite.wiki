@@ -1,7 +1,6 @@
 
-From [final-COVID](final-COVID)
 
-> We will then create documentation and specifications from the Sugar activities to use as a guide to porting them.
+We will create documentation and specifications from the Sugar activities to use as a guide to porting them.
 
 Our Sugar desktop projects to explore and describe are:
 

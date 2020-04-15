@@ -1,7 +1,5 @@
 
-From [final-COVID](final-COVID)
-
-> We will extract from existing Sugarizer examples representative examples of the components and behaviors we need to use in our ports.
+We will extract from existing Sugarizer examples representative examples of the components and behaviors we need to use in our ports.
 
 
 Our Sugarizer projects to explore and describe are:
