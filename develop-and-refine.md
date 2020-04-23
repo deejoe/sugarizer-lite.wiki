@@ -65,4 +65,8 @@ descriptions. Credit for descriptions written by others should be given in
 commit messages and in the body of the document. URLs to the relevant issues 
 should also be included.
 
+Please push to branches with a similar naming scheme as for the development
+projects mentioned above: `username/projectname-optionalword-number`
+
+So, for instance `ritjoe/narwhaljoust-intro-1`
 
